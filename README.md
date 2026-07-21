@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Zoe du Plessis! 👋
 
-<!--
-**ZoeduPlessis/ZoeduPlessis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 BSc Information Technology Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+🤖 Passionate about Artificial Intelligence, Software Development, and Web Development
+
+🌱 Always learning new technologies and improving my programming skills.
+
+---
+
+## Technologies & Tools
+
+- Java
+- C#
+- HTML
+- CSS
+- JavaScript
+- SQL
+- PHP
+- Git & GitHub
+- QlikView
+
+---
+
+## Featured Projects
+
+🌐 Portfolio Website  
+https://zoeduplessis.github.io/Virtual-CV/
+
+💻 Virtual CV Repository  
+https://github.com/ZoeduPlessis/Virtual-CV
+
+---
+
+## Connect With Me
+
+💼 LinkedIn:
+https://www.linkedin.com/in/zoe-du-plessis-3b4469385/
+
+🌐 Portfolio:
+https://zoeduplessis.github.io/Virtual-CV/
+
+📫 Feel free to connect with me!
